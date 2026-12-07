@@ -36,6 +36,15 @@ Eview receivers output **Septentrio SBF** and **NMEA** and work with the existin
 Configuration examples: **[ardupilot-config-examples](https://github.com/Eviewgnss/ardupilot-config-examples)** (ArduPilot parameters for HB6, HB52, HBEV322, HB6 Pro and HB10). PX4 and ROS 2 examples coming next.
 
 ---
+## Field tests
+
+Real-world results from our FAE team, measured from raw SBF logs:
+
+| Date | Test | Result |
+| --- | --- | --- |
+| Dec 2026 | [RTK fix rate under tree canopy and in an urban canyon (mosaic-G5 P3)](field-tests/2026-12-rtk-tree-canopy-urban-canyon-mosaic-g5-p3.md) | 98.68 % fixed under canopy, 45.74 % in an urban canyon (Loose mode) |
+
+---
 
 ## Datasheets, manuals and quotes
 
