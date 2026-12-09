@@ -46,6 +46,22 @@ Real-world results from our FAE team, measured from raw SBF logs:
 
 ---
 
+## Latest guides and videos
+
+| Topic | Article | Video |
+| --- | --- | --- |
+| RTK under tree canopy and in an urban canyon (mosaic-G5 P3, FAE field test) | [Article](https://gnss-solutions.com/rtk-tree-canopy-urban-canyon-fix-rate-mosaic-g5-p3/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | [YouTube](https://youtu.be/4ENjRzrq17s) |
+| Septentrio receiver health check: firmware, AGC gain and fix status | [Article](https://gnss-solutions.com/septentrio-receiver-health-check-firmware-agc-status/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | – |
+| SBF Analyzer Front End Gain (AGC): find antenna or interference problems | [Article](https://gnss-solutions.com/sbf-analyzer-verify-file-contents-front-end-gain/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | [YouTube](https://youtu.be/36Kgk98hFuA) |
+| HB56 (mosaic-X5) + ROS 2 Jazzy: RTK GPS waypoint navigation with Nav2 | [Article](https://gnss-solutions.com/hb56-ros-2-rtk-gps-waypoint-navigation-nav2/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | – |
+| mosaic-X5 standalone vs SBAS accuracy: 30-minute test data (Septentrio data) | [Article](https://gnss-solutions.com/mosaic-x5-standalone-vs-sbas-accuracy-test/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | – |
+| Dual-antenna GNSS heading receivers compared | [Article](https://gnss-solutions.com/dual-antenna-gnss-heading-receivers-compared/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | – |
+| Setting up a reliable GNSS base station for RTK | [Article](https://gnss-solutions.com/rtk-base-station-setup-guide/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | [YouTube](https://youtu.be/2aku8TTKrE4) |
+
+More videos: [youtube.com/@EviewGNSS](https://www.youtube.com/@EviewGNSS)
+
+---
+
 ## Datasheets, manuals and quotes
 
 Datasheets and manuals are sent by email, and all products are quoted on request:
