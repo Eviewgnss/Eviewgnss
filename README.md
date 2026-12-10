@@ -42,6 +42,7 @@ Real-world results from our FAE team, measured from raw SBF logs:
 
 | Date | Test | Result |
 | --- | --- | --- |
+| Dec 2026 | [mosaic-X5 RTK precision over a 6-hour static session (HB56)](field-tests/2026-12-mosaic-x5-rtk-6-hour-static-test.md) | 100 % RTK Fixed (21,600/21,600 epochs), 2.9 mm horizontal / 7.1 mm vertical RMS vs 6-h mean, one 57.5 mm "fixed" height excursion |
 | Dec 2026 | [RTK fix rate under tree canopy and in an urban canyon (mosaic-G5 P3)](field-tests/2026-12-rtk-tree-canopy-urban-canyon-mosaic-g5-p3.md) | 98.68 % fixed under canopy, 45.74 % in an urban canyon (Loose mode) |
 
 ---
