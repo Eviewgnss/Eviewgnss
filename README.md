@@ -51,6 +51,8 @@ Real-world results from our FAE team, measured from raw SBF logs:
 
 | Topic | Article | Video |
 | --- | --- | --- |
+| mosaic-X5 not getting RTK Fixed? Step-by-step troubleshooting guide (checks, commands, error codes) | [Article](https://gnss-solutions.com/mosaic-x5-not-getting-rtk-fixed/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | – |
+| mosaic-X5 RTK accuracy: 6-hour static test results (HB56, own field test) | [Article](https://gnss-solutions.com/mosaic-x5-rtk-accuracy-6-hour-static-test/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | – |
 | RTK under tree canopy and in an urban canyon (mosaic-G5 P3, FAE field test) | [Article](https://gnss-solutions.com/rtk-tree-canopy-urban-canyon-fix-rate-mosaic-g5-p3/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | [YouTube](https://youtu.be/4ENjRzrq17s) |
 | Septentrio receiver health check: firmware, AGC gain and fix status | [Article](https://gnss-solutions.com/septentrio-receiver-health-check-firmware-agc-status/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | – |
 | SBF Analyzer Front End Gain (AGC): find antenna or interference problems | [Article](https://gnss-solutions.com/sbf-analyzer-verify-file-contents-front-end-gain/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme) | [YouTube](https://youtu.be/36Kgk98hFuA) |
